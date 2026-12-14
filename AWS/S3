@@ -1,0 +1,149 @@
+# AWS S3 Commands
+
+## 1. List All S3 Buckets
+
+Command Name: List Buckets
+
+Command:
+
+```bash
+aws s3 ls
+```
+
+Purpose: Displays all S3 buckets in your AWS account.
+
+## 2. Create an S3 Bucket
+
+Command Name: Make Bucket
+
+Command:
+
+```bash
+aws s3 mb s3://my-unique-bucket-name
+```
+
+Purpose: Creates a new S3 bucket.
+
+## 3. List Files Inside a Bucket
+
+Command Name: List Bucket Objects
+
+Command:
+
+```bash
+aws s3 ls s3://my-bucket-name
+```
+
+Purpose: Displays files and folders inside an S3 bucket.
+
+## 4. Upload a File to S3
+
+Command Name: Copy File to S3
+
+Command:
+
+```bash
+aws s3 cp file.txt s3://my-bucket-name/
+```
+
+Purpose: Uploads a local file to an S3 bucket.
+
+## 5. Download a File from S3
+
+Command Name: Copy File from S3
+
+Command:
+
+```bash
+aws s3 cp s3://my-bucket-name/file.txt .
+```
+
+Purpose: Downloads a file from S3 to your local system.
+
+## 6. Copy Files Between S3 Buckets
+
+Command Name: Copy S3 Objects
+
+Command:
+
+```bash
+aws s3 cp s3://source-bucket/file.txt s3://destination-bucket/
+```
+
+Purpose: Copies files from one S3 bucket to another.
+
+## 7. Synchronize Files with S3
+
+Command Name: Sync Files
+
+Command:
+
+```bash
+aws s3 sync ./backup s3://my-bucket-name/backup/
+```
+
+Purpose: Synchronizes files between a local folder and an S3 bucket.
+
+## 8. Delete a File from S3
+
+Command Name: Remove S3 Object
+
+Command:
+
+```bash
+aws s3 rm s3://my-bucket-name/file.txt
+```
+
+Purpose: Deletes a file from an S3 bucket.
+
+## 9. Check S3 Bucket Region
+
+Command Name: Get Bucket Location
+
+Command:
+
+```bash
+aws s3api get-bucket-location --bucket my-bucket-name
+```
+
+Purpose: Displays the AWS region of an S3 bucket.
+
+## 10. Delete an Empty S3 Bucket
+
+Command Name: Remove Bucket
+
+Command:
+
+```bash
+aws s3 rb s3://my-bucket-name
+```
+
+Purpose: Deletes an empty S3 bucket.
+
+## 11. Delete Bucket and Its Contents
+
+Command Name: Remove Bucket Forcefully
+
+Command:
+
+```bash
+aws s3 rb s3://my-bucket-name --force
+```
+
+Purpose: Deletes the bucket and its objects. Use carefully because this can permanently delete data.
+
+---
+
+## S3 Commands and Their Uses
+
+| Command | Name | Use |
+|---|---|---|
+| aws s3 ls | List Buckets | List buckets |
+| aws s3 mb | Make Bucket | Create bucket |
+| aws s3 cp | Copy | Upload or download files |
+| aws s3 sync | Sync | Synchronize files |
+| aws s3 rm | Remove | Delete files |
+| aws s3 rb | Remove Bucket | Delete bucket |
+| aws s3api get-bucket-location | Get Location | Check bucket region |
+
+---
